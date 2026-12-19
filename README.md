@@ -1,5 +1,7 @@
 My personal portfolio with a 3D starfield background, scroll animations, and a working contact form.
 
+LINK:https://personal-portfolio-three-beta-46.vercel.app
+
 Features
 3D WebGL starfield with mouse parallax (Three.js)
 Scroll-triggered animations (GSAP)
